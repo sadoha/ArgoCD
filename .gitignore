@@ -1,0 +1,8 @@
+# Generated reports (contain cluster and image data)
+argocd-report-*.html
+
+# Secrets and local files
+.env
+*.pem
+*.key
+.DS_Store
